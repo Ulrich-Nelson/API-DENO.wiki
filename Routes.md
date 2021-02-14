@@ -52,7 +52,7 @@ La liste complète des routes disponibles est consultable sur le code dans le do
 
  * get(`/songs/play/:fileName`) : Jouer un song 
 
- *get(`/songs/:id`) : Récupération d'un song à partir de son identifiant
+ * get(`/songs/:id`) : Récupération d'un song à partir de son identifiant
 
    
 ## Gestion des factures  
