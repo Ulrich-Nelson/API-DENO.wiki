@@ -4,7 +4,7 @@ firstname, lastname, email, password, date_naissance, sexe
 
 La liste complète des routes disponibles est consultable sur le code dans le dossier **routes**
 
-### Gestion des utilisateurs
+## Gestion des utilisateurs
 
   * `/register` : Ajoute un utilisateur en lisant les informations suivantes : 
     * _firstname_*
@@ -50,7 +50,7 @@ La liste complète des routes disponibles est consultable sur le code dans le do
 * `/user` :Supprimer parent et ses enfants associés.  
     
 
-### Gestion des song
+## Gestion des songs
 
   * `/songs/` : Route de création d'un song
  
@@ -61,7 +61,7 @@ La liste complète des routes disponibles est consultable sur le code dans le do
  * `/songs/:id` : Récupération d'un song à partir de son identifiant
 
    
-### Gestion des fichiers en lecture seulement
+## Gestion des factures
 
 
 
