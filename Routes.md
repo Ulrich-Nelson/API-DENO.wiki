@@ -52,9 +52,15 @@ La liste complète des routes disponibles est consultable sur le code dans le do
 
 ### Gestion des song
 
-  * `/` : Route de création d'un song
+  * `/songs/` : Route de création d'un song
  
+ * `/songs/` : récupérer tous les songs 
 
+ * `/songs/play/:fileName` : Jouer un song    /:id
+
+ * `/songs/:id` : Récupération d'un song à partir de son identifiant
+
+   
 ### Gestion des fichiers en lecture seulement
 
 
