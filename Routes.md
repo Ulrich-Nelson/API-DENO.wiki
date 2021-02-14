@@ -61,8 +61,13 @@ La liste complète des routes disponibles est consultable sur le code dans le do
  * `/songs/:id` : Récupération d'un song à partir de son identifiant
 
    
-## Gestion des factures
+## Gestion des factures  
 
+ * post(`/bills/`) : Création d'un facture
+
+ * get(`/bills/`) : Récupérer toutes les factures d'un utilisateur
+ 
+ 
 
 
 _*information obligatoire_
