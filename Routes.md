@@ -1,7 +1,5 @@
 La liste complète des routes disponibles est consultable sur le code dans le dossier routes
 
-firstname, lastname, email, password, date_naissance, sexe
-
 La liste complète des routes disponibles est consultable sur le code dans le dossier **routes**
 
 ## Gestion des utilisateurs
