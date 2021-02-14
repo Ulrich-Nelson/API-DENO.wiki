@@ -7,9 +7,9 @@ La liste complète des routes disponibles est consultable sur le code dans le do
 ### Gestion de l'utilisateur
 
   * `/register` : Ajoute un utilisateur en lisant les informations suivantes : 
-    * _username_* : nom d'utilisateur du nouveau compte
-    * _email_* : email du nouvel utilisateur (voir [syntaxe](https://github.com/Flones/DropBox/wiki/Syntaxe))
-    * _password_* : mot de passe de l'utilisateur (doit respecter certains critères de [syntaxe](https://github.com/Flones/DropBox/wiki/Syntaxe) et sera crypté avant d'être stocké)
+    * _firstname_*
+    * _lastname_* 
+    * _password_* 
     * _role_ : détermine le rôle de l'utilisateur Admin ou User(par défaut)
 
   * `/user/connexion` : Connecte un utilisateur en lisant les informations fournis : 
