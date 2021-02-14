@@ -1,6 +1,5 @@
 La liste complète des routes disponibles est consultable sur le code dans le dossier routes
 
-La liste complète des routes disponibles est consultable sur le code dans le dossier **routes**
 
 ## Gestion des utilisateurs
 
