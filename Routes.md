@@ -9,19 +9,28 @@ La liste complète des routes disponibles est consultable sur le code dans le do
   * `/register` : Ajoute un utilisateur en lisant les informations suivantes : 
     * _firstname_*
     * _lastname_* 
-    * _password_* 
-    * _role_ : détermine le rôle de l'utilisateur Admin ou User(par défaut)
+    * _email_* 
+    * _password_*
+    * _date_naissance_*
+    * _sexe_*
+    * _role_ : détermine le rôle de l'utilisateur Admin, parent et enfant (par défaut)
 
-  * `/user/connexion` : Connecte un utilisateur en lisant les informations fournis : 
+  * `/login` : Connecte un utilisateur en lisant les informations fournis : 
     * _email_* : email de l'utilisateur
     * _password_** : mot de passe de l'utilisateur
 
-  * `/user/forgot` : Envoie un email à l'utilisateur qui a oublié son mot de passe, ce lien permet la réinitialisation du mot de passe : 
-    * _email_* : email du compte dont le mot de passe est perdu
+ * `/login` : Connecte un utilisateur en lisant les informations fournis : 
+    * _email_* : email de l'utilisateur
+    * _password_** : mot de passe de l'utilisateur
 
-  * `/user/reset` : Modifie le mot de passe d'un utilisateur
-    * _password_* : nouveau mot de passe
+  * `/subscription` :souscription d'un utilisateur parent pour donner la possibilité aux enfants d'accéder aux ressources: 
+    
 
+  * `/user` :Editer le profil d'un utilisateur
+    
+
+ * `/user/off` :Déconnecter un utilisateur 
+    
 
 ### Gestion des fichiers de code editable
 
