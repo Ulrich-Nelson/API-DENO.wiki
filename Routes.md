@@ -3,7 +3,7 @@ La liste complète des routes disponibles est consultable sur le code dans le do
 
 ## Gestion des utilisateurs
 
-  * post(`/register`) : Ajoute un utilisateur en lisant les informations suivantes : 
+  * `post(/register)` : Ajoute un utilisateur en lisant les informations suivantes : 
     * _firstname_*
     * _lastname_* 
     * _email_* 
