@@ -51,7 +51,7 @@ La liste complète des routes disponibles est consultable sur le code dans le do
  
  * get(`/songs/`) : récupérer tous les songs 
 
- * get(`/songs/play/:fileName`) : Jouer un song    /:id
+ * get(`/songs/play/:fileName`) : Jouer un song 
 
  *get(`/songs/:id`) : Récupération d'un song à partir de son identifiant
 
