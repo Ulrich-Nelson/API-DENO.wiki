@@ -20,7 +20,7 @@ La liste complète des routes disponibles est consultable sur le code dans le do
   * `post(/subscription)` :souscription d'un utilisateur parent pour donner la possibilité aux enfants d'accéder aux ressources: 
     
 
-  * `put(/user)` :Editer le profil d'un utilisateur
+  * `put(/user)` : Editer le profil d'un utilisateur
     
 
  * `delete(/user/off)` :Déconnecter un utilisateur   
@@ -57,7 +57,7 @@ La liste complète des routes disponibles est consultable sur le code dans le do
    
 ## Gestion des factures  
 
- * `post(/bills/)` : Création d'un facture
+ * `post(/bills/)` : Créer  une  facture
 
  * `get(/bills/)` : Récupérer toutes les factures d'un utilisateur
  
