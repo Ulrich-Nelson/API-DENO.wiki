@@ -10,7 +10,7 @@ La liste complète des routes disponibles est consultable sur le code dans le do
     * _password_*
     * _date_naissance_*
     * _sexe_*
-    * _role_ : détermine le rôle de l'utilisateur Admin, parent et enfant (parent par défaut)
+    * _role_ : détermine le rôle de l'utilisateur "Admin, parent et enfan" (parent par défaut)
 
   * `post(/login)` : Connecte un utilisateur en lisant les informations fournis : 
     * _email_* : email de l'utilisateur
